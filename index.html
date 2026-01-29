@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./assets/images/favicon-32x32.png"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+      rel="stylesheet"
+    />
+
+    <title>Frontend Mentor | News homepage</title>
+
+    <style>
+      .menu-r {
+        position: absolute;
+        background-color: white;
+        z-index: 999;
+        display: flex;
+        justify-content: start;
+        align-items: start;
+        flex-direction: column;
+        width: 400px;
+        height: 4000px;
+        font-size: 35px;
+        transform: translateY(170px);
+        margin-left: 630px;
+        padding-left: 40px;
+        padding-top: 50px;
+        gap: 100px;
+        font-family: Arial, Helvetica, sans-serif;
+        box-shadow: -340px 0px rgba(0, 0, 0, 0.428);
+      }
+
+      .container {
+        position: relative;
+      }
+      .close {
+        transform: translateX(300px);
+      }
+      .hidden {
+        display: none;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="menu-r hidden">
+      <img class="close" src="assets/images/icon-menu-close.svg" alt="" />
+      <div>
+        <p class="option">Home</p>
+        <p class="option">New</p>
+        <p class="option">Popular</p>
+        <p class="option">Trending</p>
+        <p class="option">Categories</p>
+      </div>
+    </div>
+    <div class="container">
+      <div class="heading">
+        <h1
+          class="w"
+          style="font-family: Georgia, 'Times New Roman', Times, serif"
+        >
+          W.
+        </h1>
+        <img class="menu" src="assets/images/icon-menu.svg" alt="" />
+        <div class="options">
+          <p class="option">Home</p>
+          <p class="option">New</p>
+          <p class="option">Popular</p>
+          <p class="option">Trending</p>
+          <p class="option">Categories</p>
+        </div>
+      </div>
+      <div class="firstmiddle">
+        <div class="firstcontainer">
+          <img class="headimg" src="assets/images/image-web-3-desktop.jpg" />
+          <div class="minicontainer2">
+            <div class="h2">
+              <h2 class="h22">The Bright Future of Web 3.0?</h2>
+            </div>
+            <div class="minicontainer1">
+              <p class="paragraph">
+                We dive into the next evolution of the web that claims to put
+                the power of the platforms back into the hands of the people.
+                But is it really fulfilling its promise?
+              </p>
+              <button>READ MORE</button>
+            </div>
+          </div>
+        </div>
+        <div class="blacknote">
+          <h1 style="color: rgb(250, 171, 86)">New</h1>
+          <div class="onerow">
+            <h4>Hydrogen VS Electric Cars</h4>
+            <p style="color: rgba(255, 255, 255, 0.548)">
+              Will hydrogen-fueled cars ever catch up to EVs?
+            </p>
+          </div>
+          <div class="onerow">
+            <h4>The Downsides of AI Artistry</h4>
+            <p style="color: rgba(255, 255, 255, 0.548)">
+              What are the possible adverse effects of on-demand AI image
+              generation?
+            </p>
+          </div>
+          <div class="onerow2">
+            <h4>Is VC Funding Drying Up?</h4>
+            <p style="color: rgba(255, 255, 255, 0.548)">
+              Private funding by VC firms is down 50% YOY. We take a look at
+              what that means.
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="bottom">
+        <div class="onebottom">
+          <img class="image" src="assets/images/image-retro-pcs.jpg" />
+          <div class="numbers">
+            <p class="number">01</p>
+            <p class="hovertext" style="margin-top: -30px">
+              <b>Reviving Retro PCs</b>
+            </p>
+            <p class="text">
+              What happens when old PCs are given modern upgrades?
+            </p>
+          </div>
+        </div>
+        <div class="onebottom">
+          <img class="image" src="assets/images/image-top-laptops.jpg" />
+          <div class="numbers">
+            <p class="number">02</p>
+            <p class="hovertext" style="margin-top: -30px">
+              <b>Top 10 Laptops of 2022</b>
+            </p>
+            <p class="text">Our best picks for various needs and budgets.</p>
+          </div>
+        </div>
+        <div class="onebottom">
+          <img class="image" src="assets/images/image-gaming-growth.jpg" />
+          <div class="numbers">
+            <p class="number">03</p>
+            <p class="hovertext" style="margin-top: -30px">
+              <b>The Growth of Gaming</b>
+            </p>
+            <p class="text">
+              How the pandemic has sparked fresh opportunities.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script>
+      let btn = document.querySelector(".menu");
+      let close = document.querySelector(".close");
+      let box = document.querySelector(".menu-r");
+      btn.addEventListener("click", function () {
+        box.classList.remove("hidden");
+      });
+      close.addEventListener("click", function () {
+        box.classList.add("hidden");
+      });
+    </script>
+  </body>
+</html>
